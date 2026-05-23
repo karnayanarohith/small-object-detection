@@ -340,7 +340,7 @@ python tools/test.py \
 
 ## Author
 
-**Rohith Karnaya**
+**Rohith Karnayana**
 B.Tech Electronics and Communication Engineering
 Andhra University College of Engineering
 [GitHub](https://github.com/karnayanarohith)

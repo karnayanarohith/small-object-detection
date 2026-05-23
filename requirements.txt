@@ -1,0 +1,19 @@
+# Core
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+
+# OpenMMLab
+mmengine>=0.10.0
+mmcv==2.1.0
+mmdet==3.3.0
+
+# Scientific
+numpy<2
+scipy
+pycocotools
+
+# Utilities
+opencv-python
+Pillow
+matplotlib
